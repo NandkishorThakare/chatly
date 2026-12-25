@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: chatly-api-nandkishor
+    runtime: node
+    rootDir: server
+    plan: free
+    region: singapore
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CLIENT_URL
+        value: https://chatly-nandkishor.vercel.app
+      - key: JWT_SECRET
+        generateValue: true
+      - key: STORAGE_DRIVER
+        value: local
+      - key: MONGO_URI
+        sync: false
