@@ -2,6 +2,8 @@
 
 Chatly is a full-stack, real-time chat application built with **React + TypeScript + Tailwind CSS** on the frontend and **Node.js + Express + Socket.IO + MongoDB** on the backend. It supports direct messages, group chats, rich media attachments, read receipts, typing indicators, notifications, contacts, blocking and reporting, profile/settings management, and an admin dashboard.
 
+**Live deployment:** [chatly-nandkishor.vercel.app](https://chatly-nandkishor.vercel.app) · **API:** [chatly-api-nandkishor.onrender.com](https://chatly-api-nandkishor.onrender.com/api/health)
+
 > **Security note:** Chatly does **not** implement end-to-end encryption. Messages are stored on the server (MongoDB) so they can be synced across devices.
 
 ---
